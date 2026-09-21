@@ -139,8 +139,8 @@ const CSS = `
 .cpm-cat-form{display:flex;align-items:center;gap:8px;margin:-6px 0 14px}
 .cpm-cat-input{flex:1;width:auto;max-width:260px}
 select.cpm-input{cursor:pointer}
-button:has(.cpm-ab-icon){width:30px;height:30px;min-width:30px;padding:0;gap:0;border-radius:4px;background-color:#212121;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
-button:has(.cpm-ab-icon):hover{background-color:#373737;color:#fff}
+button:has(.cpm-ab-icon){width:30px;height:30px;min-width:30px;padding:0;gap:0;border-radius:4px;background-color:#5b8cff;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+button:has(.cpm-ab-icon):hover{background-color:#6f9bff;color:#fff}
 `;
 
 let overlayEl = null;
